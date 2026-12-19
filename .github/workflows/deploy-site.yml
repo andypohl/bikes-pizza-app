@@ -73,6 +73,9 @@ jobs:
       environment: production
       ref: ${{ needs.release.outputs.tag }}
       only: hosting:home
+    # The environment's secrets are only seen by a called workflow when the
+    # caller passes them on; without the Storefront token the shop builds empty.
+    secrets: inherit
 
   gate-development:
     name: Space out development rebuilds
@@ -97,3 +100,6 @@ jobs:
       environment: development
       ref: main
       only: hosting:home
+    # The environment's secrets are only seen by a called workflow when the
+    # caller passes them on; without the Storefront token the shop builds empty.
+    secrets: inherit
