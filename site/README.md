@@ -70,8 +70,8 @@ so it stays with Shopify. The cart lives in the browser
 (`src/scripts/cart.ts`, localStorage); the header's Cart button shows a
 badge with the count and opens a drawer whose quantity controls reflect
 what is in the cart, with a Checkout link that hands the whole cart to
-Shopify as one cart permalink. The header's Store button goes to
-`/shop/` when the build has products and to that domain otherwise. The
+Shopify as one cart permalink. The header's Store button always goes to
+`/shop/`. The
 functions ask for a rebuild when a post changes; a product change in
 Shopify shows up at the next build.
 
