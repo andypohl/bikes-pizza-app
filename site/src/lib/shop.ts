@@ -40,7 +40,7 @@ export const STORE_URL = (import.meta.env.PUBLIC_STORE_URL || 'https://shop.bike
  * Where the Storefront API is called: the shop's `*.myshopify.com` host or
  * a custom domain connected to the store; the store's own domain unless
  * overridden. The token is `PUBLIC_SHOPIFY_STOREFRONT_TOKEN`; without one
- * the build has no products (the Store button then links to the store).
+ * the build has no products (the shop page then says it is empty).
  */
 const STORE_DOMAIN: string = import.meta.env.PUBLIC_SHOPIFY_STORE_DOMAIN || new URL(`${STORE_URL}/`).host;
 const STOREFRONT_TOKEN: string = import.meta.env.PUBLIC_SHOPIFY_STOREFRONT_TOKEN || '';
